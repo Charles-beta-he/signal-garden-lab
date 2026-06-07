@@ -1,0 +1,18 @@
+{
+  "source": "docs/design-draft.html",
+  "target": "src/main.jsx + src/styles.css",
+  "method": "MCP-style evidence transform",
+  "transform_rules": [
+    "保留原创 Signal Garden 概念，但移除复古纸张质感",
+    "转为 Hermes 熟悉的深色控制台、门禁卡片、证据状态与失败出口",
+    "把作业要求表达为 Design/MCP/Cloud/Tests 四个 gates",
+    "不把 AWS 账号和网盘上传伪装成已完成；显示 NEEDS ACCOUNT"
+  ],
+  "style_tokens": {
+    "surface": "#090b11",
+    "accent_default": "#3d63ff",
+    "accent_original": "#65d46e",
+    "radius_card": "28px",
+    "density": "evidence dashboard"
+  }
+}
