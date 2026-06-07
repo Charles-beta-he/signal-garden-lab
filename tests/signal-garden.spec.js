@@ -17,7 +17,7 @@ test('all assignment gates are visible', async ({ page }) => {
 
 test('links expose PRD and test report', async ({ page }) => {
   await page.goto('/');
-  await expect(page.getByRole('link', { name: '查看 PRD' })).toHaveAttribute('href', '/docs/PRD.md');
+  await expect(page.getByRole('link', { name: '查看 PRD' })).toHaveAttribute('href', /\/docs\/PRD\.md$/);
   await page.getByRole('link', { name: '查看测试报告' }).click();
   await expect(page.getByRole('heading', { name: '自动化测试报告' })).toBeVisible();
 });

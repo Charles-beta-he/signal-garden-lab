@@ -28,6 +28,7 @@ function App() {
   const [mode, setMode] = useState('Hermes');
   const selected = styles[mode];
   const progress = useMemo(() => Math.round(gates.filter(g => g.done).length / gates.length * 100), []);
+  const base = import.meta.env.BASE_URL;
 
   return (
     <main className="shell" style={{ '--accent': selected.accent }}>
@@ -37,8 +38,8 @@ function App() {
           <h1 id="page-title">{selected.title}</h1>
           <p className="subtitle">{selected.subtitle}</p>
           <div className="actions" aria-label="主要操作">
-            <a className="button primary" href="/docs/PRD.md">查看 PRD</a>
-            <a className="button secondary" href="/test-report.html">查看测试报告</a>
+            <a className="button primary" href={`${base}docs/PRD.md`}>查看 PRD</a>
+            <a className="button secondary" href={`${base}test-report.html`}>查看测试报告</a>
           </div>
         </div>
         <aside className="control-card" aria-label="项目状态卡">
